@@ -1,0 +1,20 @@
+{
+  "name": "cdktf_cdktf_provider_null",
+  "package": "cdktf-cdktf-provider-null",
+  "version": "1.0.0",
+  "title": "مكتبة cdktf_cdktf_provider_null للغة APL",
+  "description": "مكتبة cdktf_cdktf_provider_null للغة APL. كلمات عربية للغة APL تلف حزمة cdktf_cdktf_provider_null.",
+  "entry": "cdktf_cdktf_provider_null_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdktf-cdktf-provider-null"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdktf_cdktf_provider_null"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdktf_cdktf_provider_null"
+}
