@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cdktf_cdktf_provider_null للغة APL
 
 مكتبة cdktf_cdktf_provider_null للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cdktf_cdktf_provider_null`.
